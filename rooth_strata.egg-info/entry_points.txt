@@ -1,0 +1,2 @@
+[console_scripts]
+rooth-strata = strata.interfaces.cli:main
